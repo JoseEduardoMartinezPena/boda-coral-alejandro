@@ -784,4 +784,16 @@ export const invitaciones = {
     nombre: "Francesc Casanova",
     pases: 1,
   },
+
+  "BQ-WrRxWrwfS": {
+    id: "INV-132",
+    nombre: "Josue Aguilar",
+    pases: 2,
+  },
+
+  "sm7NEMeYCPqC": {
+    id: "INV-133",
+    nombre: "Rodrigo Alonso",
+    pases: 1,
+  },
 };
